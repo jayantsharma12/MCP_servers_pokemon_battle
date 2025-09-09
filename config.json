@@ -1,0 +1,37 @@
+{
+    "mcpServers": {
+      "pokemon-server": {
+        "command": "python",
+        "args": ["pokemon_server.py"],
+        "env": {
+          "OPENAI_API_KEY": "your-openai-api-key-here",
+          "ANTHROPIC_API_KEY": "your-anthropic-api-key-here",
+          "GOOGLE_API_KEY": "your-google-api-key-here"
+        }
+      }
+    },
+    "server": {
+      "name": "pokemon-mcp-server",
+      "version": "1.0.0",
+      "description": "Pokemon data and battle simulation server",
+      "capabilities": {
+        "resources": true,
+        "tools": true,
+        "prompts": false,
+        "sampling": false
+      }
+    },
+    "pokemon": {
+      "max_battle_turns": 20,
+      "status_effect_duration": {
+        "burn": 3,
+        "poison": 4,
+        "paralysis": 2,
+        "sleep": 2
+      },
+      "type_effectiveness": {
+        "enabled": true,
+        "include_immunities": true
+      }
+    }
+  }
